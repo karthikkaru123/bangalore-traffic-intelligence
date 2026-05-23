@@ -1,0 +1,4 @@
+# Install for local dev: pip install -r requirements-local.txt
+-r services/ingestion/requirements.txt
+-r services/dashboard/requirements.txt
+-r requirements-dev.txt

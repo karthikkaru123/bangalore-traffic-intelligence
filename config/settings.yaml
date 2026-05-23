@@ -1,0 +1,6 @@
+# Non-secret defaults (override via environment variables)
+ingest_interval_minutes: 5
+kafka_topic_raw: traffic.raw.events
+traffic_provider: mock
+log_level: INFO
+dashboard_refresh_seconds: 60
